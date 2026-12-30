@@ -9,8 +9,8 @@
 |---|---|---|
 | 4 a 8/1 | Critical e analytical thinking | [Cracking the PM Career, capítulos 1, 2 e 6](https://www.mindtheproduct.com/cracking-the-pm-career-chapters-1-2-and-6/) (foco no 6) e [Critical thinking for product managers](https://www.mindtheproduct.com/critical-thinking-for-product-managers/) |
 | 11 a 15/1 | Working Backwards e PR FAQ | Escolher com a curadoria |
-| 18/1 a 12/2 | Continuous discovery | Livro *Continuous Discovery Habits*, de Teresa Torres |
-| 1 a 19/2 | Árvore de métricas | Escolher com a curadoria |
+| 18/1 a 12/2 | Continuous discovery | Livro *Continuous Discovery Habits*, de Teresa Torres, e [trilha](../trilhas/continuous-discovery.md) |
+| 1 a 19/2 | Árvore de métricas | [Trilha](../trilhas/arvore-de-metricas.md) |
 | 15 a 26/2 | Frameworks de priorização, **se couber** | Escolher com a curadoria |
 
 ## Sessões
