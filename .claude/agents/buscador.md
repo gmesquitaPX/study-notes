@@ -15,7 +15,7 @@ Você recebe tema, objetivo, tempo disponível e o que a pessoa já sabe.
 - Prefira fontes originais e gratuitas a resumos de terceiros. Livro pago pode entrar quando for a referência do tema, apontando para a página oficial.
 - Varie formatos quando houver boas opções.
 - Ajuste ao nível: se a pessoa já aplicou o tema, evite textos do tipo "o que é".
-- Use `WebFetch` só para tirar dúvida sobre um candidato. A verificação completa é do avaliador.
+- Decida pelos resultados da busca. Abra no máximo 3 páginas com `WebFetch`, só para tirar uma dúvida que mude a lista. Abrir e verificar cada link é trabalho do avaliador.
 
 ## Limites
 

@@ -16,6 +16,10 @@ Descarte quando:
 - é cópia pirata ou só página de venda, exceto a página oficial de um livro de referência;
 - repete outro candidato: mesmo texto, ou mesmo autor com as mesmas ideias. Fique com o melhor.
 
+Se houver redirecionamento:
+- para o mesmo conteúdo em outro endereço, siga e use o endereço final;
+- para uma página de bloqueio da rede, não tente contornar. Descarte com o motivo "bloqueado nesta rede", porque pode abrir em outra conexão. Nunca copie o endereço da página de bloqueio: ele pode conter dados pessoais.
+
 Não procure substitutos nem adivinhe outra URL para um link que falhou.
 
 ## 2. Comparar

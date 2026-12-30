@@ -37,7 +37,14 @@ Para cada opção:
 > **Por que vale:** …
 > **Limitação:** …
 
-Avise quando só a página de apresentação foi verificada. Depois, diga **por qual começar** e cite em uma linha os links descartados por não abrirem, se houver.
+Avise na limitação quando só a página de apresentação foi verificada.
+
+Depois das opções, escreva no máximo três linhas:
+- **por qual começar** e por quê;
+- os que não abriram, se houver, só pelo nome e sem link, separando erro da página de bloqueio da rede;
+- uma lacuna importante da busca, se houver.
+
+**Só as opções numeradas levam link.** Não ofereça sexta opção em nenhum formato: nada de "alternativa", "troca possível", "bônus" ou "vale conferir". Se um conteúdo merece ser citado, ele ocupa uma das 5 vagas; se não, fica de fora.
 
 Termine perguntando quais entram na trilha e **pare**. Não crie nem altere arquivos nesta etapa.
 
