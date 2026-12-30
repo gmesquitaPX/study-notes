@@ -1,3 +1,7 @@
 .DS_Store
 .env
 *.log
+
+# Rascunhos locais: nunca publicar
+rascunhos/
+.claude/settings.local.json

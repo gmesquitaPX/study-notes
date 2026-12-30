@@ -1,15 +1,22 @@
 # Study Notes
 
-Minhas notas e documentações de estudos, escritas com minhas palavras e com link para as fontes.
+Minhas notas de estudo sobre produto, escritas com minhas palavras e com link para as fontes.
 
-## Como está organizado
+Sou Product Manager e, de janeiro a fevereiro de 2027, estou estudando pensamento analítico, PR FAQ, continuous discovery e árvore de métricas.
 
-- [`inbox/`](inbox/): anotações rápidas, ainda sem lugar definido
-- [`templates/`](templates/): modelo usado nas notas
-- [`assets/`](assets/): imagens
+## Por onde navegar
 
-Cada tema ganha uma pasta própria conforme as notas surgem.
+- [Roadmap](plano/roadmap.md): o que estou estudando e o progresso
+- [Trilhas](trilhas/): conteúdos que escolhi para cada tema
+- [Notas](notas/): o que aprendi em cada manhã de estudo
+- [Template](templates/nota-de-estudo.md): o modelo que uso nas notas
 
-## Índice
+## Curadoria com agentes
 
-_Em construção._
+O repositório tem uma skill do [Claude Code](https://claude.com/claude-code) que me ajuda a escolher o que estudar. Um agente [busca](.claude/agents/buscador.md) conteúdos e outro [avalia](.claude/agents/avaliador.md) e verifica os links. O resultado são até 5 opções, e eu decido o que entra na trilha.
+
+Para usar, abra o repositório no Claude Code e digite:
+
+```
+/curadoria continuous discovery
+```
